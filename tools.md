@@ -98,6 +98,11 @@ sudo systemctl start docker
 docker --version
 ```
 
+## Install docker compose
+```
+sudo apt install docker-compose-v2 -y
+```
+
 - Add the jenkins user to the docker group:bash
 ```
 sudo usermod -aG docker jenkins
